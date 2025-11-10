@@ -13,7 +13,7 @@
 					</button>	
 					<!-- Collect the nav links, forms, and other content for toggling -->
 					<div class="collapse navbar-collapse offset" id="navbarSupportedContent">
-						<ul class="nav navbar-nav menu_nav justify-content-end">
+						<ul class="nav navbar-nav menu_nav justify-content-end" id="menu">
 							<li class="nav-item"><router-link class="nav-link" :to="{ name:'home' }">Home</router-link></li>
 							<li class="nav-item"><router-link class="nav-link" :to="{ name:'about' }">About</router-link></li>
 							<li class="nav-item"><router-link class="nav-link" :to="{ name:'services' }">Services</router-link></li>
@@ -35,5 +35,7 @@ export default {
 </script>
 
 <style scoped>
-
+	#menu .router-link-exact-active {
+		color: blue;
+	}
 </style>
